@@ -1,52 +1,95 @@
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+.section-wrapper .resume-wrapper {
+    width: 100%;
+    padding: 5rem 8%;
+    text-align: center;
 }
-.resume-wrapper{
-    height: fit-content;
-    
-}
-.resume-preview {
-  width: 60%;
-  max-width: 850px;
-  background: white;
-  margin: 1.5rem auto;
-  padding: 1.5rem;
-  border-radius: 8px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 
-  box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+.section-wrapper .resume-wrapper .section-heading {
+    margin-bottom: 2.5rem;
+}
+.resume-wrapper .section-heading {
+    width: 100%;
+    text-align: center;
+    margin: 0 auto 2.5rem;
+}
+
+.resume-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+.resume-preview {
+    width: 75%;
+    max-width: 850px;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.resume-preview:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(168, 85, 247, 0.2);
 }
 
 .resume-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  object-fit: contain;
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
 }
 
-   .download-btn {
-  background: #6c47ff;
-  padding: 0.7rem 1.4rem;
-  color: white;
-  border-radius: 8px;
-  font-weight: 600;
-  text-decoration: none;
-
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.9rem 1.8rem;
+    border: 1px solid #A855F7;
+    border-radius: 8px;
+    background: #A855F7;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
 }
 
-@media (max-width: 770px) {
-  .resume-preview {
-    width: 90%;     /* or 100% */
-    padding: 1rem;
-  }
-
-   .resume-preview {
-    width: 90%;
-    padding: 1rem;
-  }
+.download-btn:hover {
+    background: transparent;
+    color: #C084FC;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(168, 85, 247, 0.2);
 }
 
+.download-btn:focus-visible {
+    outline: 2px solid #C084FC;
+    outline-offset: 4px;
+}
+
+@media screen and (max-width: 768px) {
+    .resume-wrapper {
+        padding: 3rem 1.2rem;
+    }
+
+    .resume-preview {
+        width: 100%;
+        padding: 0.5rem;
+    }
+
+    .download-btn {
+        padding: 0.8rem 1.4rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .resume-preview,
+    .download-btn {
+        transition: none;
+    }
+}

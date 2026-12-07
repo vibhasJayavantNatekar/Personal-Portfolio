@@ -1,51 +1,45 @@
-
-
 import './Resume.css'
 import Resumepdf from '../assets/Vibhas_Natekar_Resume.pdf'
- import Resumeimg from '../assets/Resume.png'
+import Resumeimg from '../assets/Resume.png'
+import { motion } from 'motion/react'
 
 const Resume = () => {
-  return (
-    <>
-      <div id='resume' className="resume-wrapper">
-        <h1 className='section-heading' ><span className="name " >Resume</span></h1>
-        <div className="resume-conatiner">
+    return (
+        <section id="resume" className="section-wrapper resume-wrapper">
 
+            <h1 className="section-heading">
+                My <span className="name">Resume</span>
+            </h1>
 
-          <div className="btn-container">
-            <a
-              href={Resumepdf}
-              download="Vibhas_Natekar_Resume.pdf"
-              className="download-btn">
+            <motion.div
+                className="resume-container"
+                initial={{ opacity: 0, y: 35 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7 }}
+            >
 
-              Download Resume
-            </a>
+                <div className="resume-preview">
+                    <img
+                        src={Resumeimg}
+                        alt="Resume preview of Vibhas Natekar"
+                        className="resume-img"
+                    />
+                </div>
 
-          </div>
+                <a
+                    href={Resumepdf}
+                    download="Vibhas_Natekar_Resume.pdf"
+                    className="download-btn"
+                >
+                    Download Resume
+                    <span> ↓</span>
+                </a>
 
-          <div className="resume-preview">
-            <img src={Resumeimg} alt="" className='resume-img' />
+            </motion.div>
 
-          </div>
-
-          <div className="btn-container">
-            <a
-              href={Resumepdf}
-              download="Vibhas_Natekar_Resume.pdf"
-              className="download-btn">
-
-              Download Resume
-            </a>
-
-
-
-
-
-          </div>
-        </div></div>
-
-      </>
-      )
+        </section>
+    )
 }
 
-      export default Resume
+export default Resume
