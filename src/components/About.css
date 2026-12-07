@@ -1,78 +1,101 @@
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+.about-wrapper {
+    width: 100%;
+    padding: 5rem 8% 3rem;
 }
 
-.about-wrapper .about-container{
+.about-wrapper .about-container {
     display: flex;
-    flex-direction: row;
-    /* flex-wrap: wrap; */
-   
-    height: 70vh;
-        
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+    min-height: 60vh;
 }
-
-.my-self h1 ,.section-heading {
-    padding-bottom: 2rem;
-    text-align: center;
-    font-weight: bolder;
-   
-    font-size: xx-large;
-}
-
 
 .my-self {
-    padding: 1.8rem;
-    margin: 0 8rem;
-    align-items: center;
     width: 60%;
+    padding: 1rem 0;
+}
+
+.my-self h1,
+.section-heading {
+    font-size: clamp(2rem, 3vw, 2.7rem);
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: left;
 }
 
 .my-self p {
-    font-size: 1.15rem;
-    line-height: 1.9;
+    font-size: 1.05rem;
+    line-height: 2;
     font-style: normal;
     color: rgba(255, 255, 255, 0.8);
     letter-spacing: 0.3px;
 }
 
 .my-self p .name {
-    color: #A855F7;
+    color: #B983FF;
     font-weight: 600;
-    transition: color 0.3s ease;
 }
 
-.my-self p .name:hover {
-    color: #c084fc;
+.profile-container {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .profile-avatar {
-    transition: transform 0.4s ease, filter 0.4s ease;
+    width: 100%;
+    max-width: 320px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 1.2rem;
+    border: 2px solid rgba(185, 131, 255, 0.5);
+    box-shadow: 0 10px 35px rgba(168, 85, 247, 0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .profile-avatar:hover {
-    transform: translateY(-6px) scale(1.02);
-    filter: drop-shadow(0 10px 20px rgba(168, 85, 247, 0.2));
-}
- 
-
-
-@media screen and (max-width: 770px) {
-.my-self{
-    width: 100%;
-        padding: 1.8rem;
-    margin: 0 1rem;
-}
-.about-wrapper .about-container {
-    flex-wrap: wrap;
-    height: fit-content;
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(168, 85, 247, 0.3);
 }
 
-.profile-avatar{
-    width: 100%;
-    
+@media screen and (max-width: 768px) {
+
+    .about-wrapper {
+        padding: 4rem 1.5rem 2rem;
+    }
+
+    .about-wrapper .about-container {
+        flex-direction: column-reverse;
+        gap: 2rem;
+        min-height: auto;
+    }
+
+    .my-self,
+    .profile-container {
+        width: 100%;
+    }
+
+    .my-self h1,
+    .section-heading {
+        text-align: center;
+    }
+
+    .my-self p {
+        font-size: 1rem;
+        line-height: 1.8;
+        text-align: center;
+    }
+
+    .profile-avatar {
+        max-width: 260px;
+        height: 280px;
+    }
 }
 
-    
+@media (prefers-reduced-motion: reduce) {
+    .profile-avatar {
+        transition: none;
+    }
 }
