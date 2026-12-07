@@ -27,7 +27,6 @@
 .my-self p {
     font-size: 1.05rem;
     line-height: 2;
-    font-style: normal;
     color: rgba(255, 255, 255, 0.8);
     letter-spacing: 0.3px;
 }
@@ -56,12 +55,11 @@
 }
 
 .profile-avatar:hover {
-    transform: translateY(-8px) scale(1.02);
-    box-shadow: 0 15px 40px rgba(168, 85, 247, 0.3);
+    transform: translateY(-7px) rotate(1deg) scale(1.02);
+    box-shadow: 0 18px 45px rgba(168, 85, 247, 0.28);
 }
 
 @media screen and (max-width: 768px) {
-
     .about-wrapper {
         padding: 4rem 1.5rem 2rem;
     }
