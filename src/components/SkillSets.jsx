@@ -1,89 +1,148 @@
-
-import {  SiAndroidstudio, SiCplusplus, SiCss3, SiExpress, SiGit, SiHtml5, SiJavascript, SiMongodb, SiNodedotjs, SiOracle, SiPhp, SiPostman, SiReact, SiRender,  SiXampp } from 'react-icons/si'
 import './Skillsets.css'
-import { DiJava, DiPhp, DiPython, DiVisualstudio} from 'react-icons/di'
+import { motion } from 'motion/react'
 
-import { BiLogoChrome, BiLogoGithub, BiLogoNetlify, BiLogoVisualStudio } from 'react-icons/bi'
+import {
+    SiHtml5,
+    SiCss3,
+    SiJavascript,
+    SiReact,
+    SiNodedotjs,
+    SiExpress,
+    SiMongodb,
+    SiOracle,
+    SiCplusplus,
+    SiGit,
+    SiPostman,
+    SiPhp,
+    SiAndroidstudio,
+    SiRender,
+    SiXampp
+} from 'react-icons/si'
 
+import {
+    DiJava,
+    DiPython,
+    DiVisualstudio
+} from 'react-icons/di'
 
+import {
+    BiLogoChrome,
+    BiLogoGithub,
+    BiLogoNetlify,
+    BiLogoVisualStudio
+} from 'react-icons/bi'
+
+const skillGroups = [
+    {
+        title: 'Frontend Development',
+        skills: [
+            { name: 'HTML5', icon: <SiHtml5 /> },
+            { name: 'CSS3', icon: <SiCss3 /> },
+            { name: 'JavaScript', icon: <SiJavascript /> },
+            { name: 'React.js', icon: <SiReact /> }
+        ]
+    },
+    {
+        title: 'Backend & Database',
+        skills: [
+            { name: 'Node.js', icon: <SiNodedotjs /> },
+            { name: 'Express.js', icon: <SiExpress /> },
+            { name: 'MongoDB', icon: <SiMongodb /> },
+            { name: 'Oracle DB', icon: <SiOracle /> }
+        ]
+    },
+    {
+        title: 'Programming Languages',
+        skills: [
+            { name: 'C / C++', icon: <SiCplusplus /> },
+            { name: 'Java', icon: <DiJava /> },
+            { name: 'Python', icon: <DiPython /> },
+            { name: 'PHP', icon: <SiPhp /> }
+        ]
+    },
+    {
+        title: 'Generative AI',
+        skills: [
+            { name: 'Generative AI' },
+            { name: 'LLMs' },
+            { name: 'RAG' },
+            { name: 'AI Integration' }
+        ]
+    }
+]
+
+const tools = [
+    { name: 'VS Code', icon: <BiLogoVisualStudio /> },
+    { name: 'Visual Studio', icon: <DiVisualstudio /> },
+    { name: 'Git', icon: <SiGit /> },
+    { name: 'GitHub', icon: <BiLogoGithub /> },
+    { name: 'Postman', icon: <SiPostman /> },
+    { name: 'Chrome', icon: <BiLogoChrome /> },
+    { name: 'Netlify', icon: <BiLogoNetlify /> },
+    { name: 'Render', icon: <SiRender /> },
+    { name: 'XAMPP', icon: <SiXampp /> },
+    { name: 'Android Studio', icon: <SiAndroidstudio /> }
+]
 
 const SkillSets = () => {
-
-
-
     return (
-        <>
+        <section className="skillsets-wrapper">
 
-            <div className="skillsets-wrapper">
-                <h1 className='skill-heading' ><span className='name'>Skillsets</span></h1>
-                <div className="skill-container">
-                     
-                     <h2 className='skil-badge' ><span></span> <span>Gen AI</span> </h2>
-                     <h2 className='skil-badge' ><span></span> <span>LLM</span> </h2>
-                     <h2 className='skil-badge' ><span></span> <span>RAG</span> </h2>
-                     <h2 className='skil-badge' ><span></span> <span>LLM</span> </h2>
-                     <h2 className='skil-badge' ><span></span> <span>AI Integration</span> </h2>
-                     
+            <h1 className="skill-heading">
+                My <span className="name">Skills</span>
+            </h1>
 
+            <div className="skill-groups">
 
+                {skillGroups.map((group, index) => (
+                    <motion.div
+                        className="skill-group"
+                        key={group.title}
+                        initial={{ opacity: 0, y: 25 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5, delay: index * 0.1 }}
+                    >
+                        <h2>{group.title}</h2>
 
-                    <h2 className='skil-badge'>  <span><SiHtml5/></span> HTML</h2>
-                    <h2 className='skil-badge'>  <span><SiCss3/></span> CSS</h2>
-
-
-                    <h2 className='skil-badge'>  <span><SiJavascript/></span> Javascript</h2>
-                    <h2 className='skil-badge'>  <span><SiReact/></span> React Js</h2>
-
-                    <h2 className='skil-badge'>  <span><SiNodedotjs/></span> Node Js</h2>
-
-                    <h2 className='skil-badge'>  <span><SiExpress/></span> Express</h2>
-
-                    <h2 className='skil-badge'>  <span><SiMongodb/></span> MongoDB</h2>
-                     <h2 className='skil-badge'>  <span><SiOracle/></span> Oracle DB</h2>
-              
-                      <h2 className='skil-badge'>  <span><SiCplusplus/></span> C / C++ Programming</h2>
-                     
-
-                      <h2 className='skil-badge'>  <span><DiJava/></span> Java</h2>
-                      <h2 className='skil-badge' > <span> <DiPython/> </span> Python </h2>
-                      <h2 className='skil-badge'> <span> <DiPhp/> </span> PHP </h2>
-                      <h2 className='skil-badge'>  <span><SiGit/></span>Git</h2>
-
-                      <h2 className='skil-badge'>  <span><SiPostman/></span> Postman</h2>
-
-                    
-
-
-
-
-
-
-
-                </div>
-                <div className="tools">
-                    <h1 className='skill-heading' ><span className='name'>Tools</span> I use</h1>
-                   <div className="skill-container">
-                      <h2 className='skil-badge'>  <span><BiLogoVisualStudio/></span> Vs Code</h2>
-                      <h2 className='skil-badge'>  <span><BiLogoChrome/></span> Chrome </h2>
-                      <h2 className='skil-badge'>  <span><BiLogoGithub/></span> GitHub </h2>
-                      <h2 className='skil-badge'>  <span><BiLogoNetlify/></span> Netlify </h2>
-                      <h2 className='skil-badge'>  <span><SiRender/></span>Render </h2>
-                      <h2 className='skil-badge'>  <span><SiXampp/></span>Xampp </h2>
-                      <h2 className='skil-badge'> <span><DiVisualstudio/></span> Visual Studio </h2>
-                      <h2 className='skil-badge'> <span> <SiAndroidstudio/>  </span> Android Studio </h2>
-
-
-
-
-
+                        <div className="skill-container">
+                            {group.skills.map((skill) => (
+                                <div className="skill-badge" key={skill.name}>
+                                    {skill.icon && <span>{skill.icon}</span>}
+                                    {skill.name}
+                                </div>
+                            ))}
                         </div>
-                </div>
+                    </motion.div>
+                ))}
+
             </div>
 
+            <div className="tools">
 
-           
+                <h1 className="skill-heading">
+                    Tools I <span className="name">Use</span>
+                </h1>
 
-        </>
+                <div className="skill-container">
+                    {tools.map((tool, index) => (
+                        <motion.div
+                            className="skill-badge"
+                            key={tool.name}
+                            initial={{ opacity: 0, y: 15 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 0.4, delay: index * 0.05 }}
+                        >
+                            <span>{tool.icon}</span>
+                            {tool.name}
+                        </motion.div>
+                    ))}
+                </div>
+
+            </div>
+
+        </section>
     )
 }
 
