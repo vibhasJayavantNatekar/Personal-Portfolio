@@ -10,6 +10,27 @@ const Projects = () => {
         <p>Here's few <span className="name">Projects</span> I've Worked recently.</p>
 
         <div className="project-container">
+
+          <div className="project-card">
+            <div className="img-container">   <img src={Inventory} alt="" height={200} width={300} /> </div>
+            <p className="title"> FinPilot - Personal Finance Management System </p>
+            <p>A MERN-based inventory system enabling CRUD operations, authentication, role-based access, and responsive management of products, categories, suppliers, and users, ensuring simple, scalable, and efficient inventory control.</p>
+
+            <div className="tect-stack">
+              <p>React</p> <p>Node Js</p> <p>Express</p> <p>Mongodb</p>
+
+            </div>
+            <div className="btn-container">
+              <button onClick={() =>
+                window.open("https://github.com/vibhasJayavantNatekar/Inventory-App.git", "_blank")
+              } >GitHub</button>
+              <button onClick={() =>
+                window.open("https://superb-nougat-77e6bc.netlify.app/", "_blank")
+              } >Live</button>
+            </div>
+
+          </div>
+
           <div className="project-card">
             <div className="img-container">   <img src={Inventory} alt="" height={200} width={300} /> </div>
             <p className="title">Inventory App</p>
@@ -21,11 +42,11 @@ const Projects = () => {
             </div>
             <div className="btn-container">
               <button onClick={() =>
-    window.open("https://github.com/vibhasJayavantNatekar/Inventory-App.git", "_blank")
-  } >GitHub</button>
-              <button  onClick={() =>
-    window.open("https://superb-nougat-77e6bc.netlify.app/", "_blank")
-  } >Live</button>
+                window.open("https://github.com/vibhasJayavantNatekar/Inventory-App.git", "_blank")
+              } >GitHub</button>
+              <button onClick={() =>
+                window.open("https://superb-nougat-77e6bc.netlify.app/", "_blank")
+              } >Live</button>
             </div>
 
           </div>
@@ -43,11 +64,11 @@ const Projects = () => {
             </div>
             <div className="btn-container">
               <button onClick={() =>
-    window.open("https://github.com/vibhasJayavantNatekar/Naturals-Ice-Cream-Website-Clone.git", "_blank")
-  }  >GitHub</button>
-              <button  onClick={() =>
-    window.open("https://naturalicecreamclonevibhas.netlify.app/", "_blank")
-  } >Live</button>
+                window.open("https://github.com/vibhasJayavantNatekar/Naturals-Ice-Cream-Website-Clone.git", "_blank")
+              }  >GitHub</button>
+              <button onClick={() =>
+                window.open("https://naturalicecreamclonevibhas.netlify.app/", "_blank")
+              } >Live</button>
             </div>
 
           </div>

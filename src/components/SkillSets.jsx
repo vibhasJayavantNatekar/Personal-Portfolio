@@ -4,7 +4,7 @@ import './Skillsets.css'
 import { DiJava, DiPhp, DiPython, DiVisualstudio} from 'react-icons/di'
 
 import { BiLogoChrome, BiLogoGithub, BiLogoNetlify, BiLogoVisualStudio } from 'react-icons/bi'
-import { Agent ,Llm  } from '@iconmind/react'
+
 
 
 const SkillSets = () => {
