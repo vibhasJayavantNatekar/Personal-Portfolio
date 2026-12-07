@@ -1,84 +1,118 @@
-
 import './Projects.css'
+import { motion } from 'motion/react'
+
 import Inventory from '../assets/inventory-app.png'
 import Natural from '../assets/natural_icecream.png'
 import FinPilot from '../assets/FinPilot.png'
+
+const projects = [
+    {
+        title: 'FinPilot - Personal Finance Management System',
+        image: FinPilot,
+        description:
+            'A MERN-based personal finance platform enabling users to manage expenses, track investments, analyse spending patterns, and gain financial insights. Integrates Google Gemini API to provide conversational financial assistance using application data.',
+        technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Gemini API'],
+        github: 'https://github.com/vibhasJayavantNatekar/Personal-Finance-Intelligence.git',
+        live: 'https://personal-finance-intelligence-frontend.onrender.com/'
+    },
+    {
+        title: 'Inventory Management System',
+        image: Inventory,
+        description:
+            'A MERN-based inventory system enabling CRUD operations, authentication, role-based access, and management of products, categories, suppliers, and users.',
+        technologies: ['React', 'Node.js', 'Express.js', 'MongoDB'],
+        github: 'https://github.com/vibhasJayavantNatekar/Inventory-App.git',
+        live: 'https://superb-nougat-77e6bc.netlify.app/'
+    },
+    {
+        title: 'Natural Ice Cream Website Clone',
+        image: Natural,
+        description:
+            'A responsive Natural Ice Cream website clone built using HTML, CSS, and Bootstrap, featuring product sections, smooth navigation, and a modern brand-inspired layout.',
+        technologies: ['HTML5', 'CSS3', 'Bootstrap'],
+        github: 'https://github.com/vibhasJayavantNatekar/Naturals-Ice-Cream-Website-Clone.git',
+        live: 'https://naturalicecreamclonevibhas.netlify.app/'
+    }
+]
+
 const Projects = () => {
-  return (
-    <>
-      <div id='projects' className="project-wrapper">
-        <h1 className='section-heading'>My Recent <span className='name'>Work</span></h1>
-        <p>Here's few <span className="name">Projects</span> I've Worked recently.</p>
+    return (
+        <section id="projects" className="project-wrapper">
 
-        <div className="project-container">
+            <h1 className="section-heading">
+                My Recent <span className="name">Work</span>
+            </h1>
 
-          <div className="project-card">
-            <div className="img-container">   <img src={FinPilot} alt="" height={200} width={300} /> </div>
-            <p className="title"> FinPilot - Personal Finance Management System </p>
-            <p>A MERN-based personal finance platform enabling users to manage expenses, track investments, analyse spending patterns, and gain financial insights. Integrates Google Gemini API, LLMs, RAG, and AI Agents to deliver conversational, data-driven financial assistance using application data.</p>
+            <p className="project-subtitle">
+                Here are some of the projects I've worked on recently.
+            </p>
 
-            <div className="tect-stack">
-              <p>React</p> <p>Node Js</p> <p>Express</p> <p>Mongodb</p> <p>Google Gemini API</p> <p>RAG</p>
+            <div className="project-container">
+
+                {projects.map((project, index) => (
+                    <motion.article
+                        className="project-card"
+                        key={project.title}
+                        initial={{ opacity: 0, y: 35 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5, delay: index * 0.15 }}
+                    >
+
+                        <div className="img-container">
+                            <img
+                                src={project.image}
+                                alt={`${project.title} screenshot`}
+                            />
+                        </div>
+
+                        <div className="project-content">
+
+                            <h2 className="project-title">
+                                {project.title}
+                            </h2>
+
+                            <p className="project-description">
+                                {project.description}
+                            </p>
+
+                            <div className="tech-stack">
+                                {project.technologies.map((tech) => (
+                                    <span key={tech}>{tech}</span>
+                                ))}
+                            </div>
+
+                            <div className="project-actions">
+
+                                <a
+                                    href={project.github}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="project-link"
+                                >
+                                    GitHub
+                                </a>
+
+                                <a
+                                    href={project.live}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="project-link live-link"
+                                >
+                                    Live Demo
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </motion.article>
+                ))}
 
             </div>
-            <div className="btn-container project-btn-container">
-              <button onClick={() =>
-                window.open("https://github.com/vibhasJayavantNatekar/Personal-Finance-Intelligence.git", "_blank")
-              } >GitHub</button>
-              <button onClick={() =>
-                window.open("https://personal-finance-intelligence-frontend.onrender.com/", "_blank")
-              } >Live</button>
-            </div>
 
-          </div>
-
-          <div className="project-card">
-            <div className="img-container">   <img src={Inventory} alt="" height={200} width={300} /> </div>
-            <p className="title">Inventory App</p>
-            <p>A MERN-based inventory system enabling CRUD operations, authentication, role-based access, and responsive management of products, categories, suppliers, and users, ensuring simple, scalable, and efficient inventory control.</p>
-
-            <div className="tect-stack">
-              <p>React</p> <p>Node Js</p> <p>Express</p> <p>Mongodb</p>
-
-            </div>
-            <div className="btn-container">
-              <button onClick={() =>
-                window.open("https://github.com/vibhasJayavantNatekar/Inventory-App.git", "_blank")
-              } >GitHub</button>
-              <button onClick={() =>
-                window.open("https://superb-nougat-77e6bc.netlify.app/", "_blank")
-              } >Live</button>
-            </div>
-
-          </div>
-
-
-
-          <div className="project-card">
-            <div className="img-container">   <img src={Natural} alt="" height={200} width={300} /> </div>
-            <p className="title">Natural Ice-Cream Website - Clone</p>
-            <p>A responsive Natural Ice Cream website clone built using HTML, CSS, and Bootstrap, featuring clean UI, product sections, smooth navigation, and a modern, brand-inspired layout for a visually appealing and extraordinarily delightful user experience.</p>
-
-            <div className="tect-stack">
-              <p>Html</p> <p>Css</p> <p>Bootstrap</p>
-
-            </div>
-            <div className="btn-container">
-              <button onClick={() =>
-                window.open("https://github.com/vibhasJayavantNatekar/Naturals-Ice-Cream-Website-Clone.git", "_blank")
-              }  >GitHub</button>
-              <button onClick={() =>
-                window.open("https://naturalicecreamclonevibhas.netlify.app/", "_blank")
-              } >Live</button>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </>
-  )
+        </section>
+    )
 }
 
-export default Projects  
+export default Projects
