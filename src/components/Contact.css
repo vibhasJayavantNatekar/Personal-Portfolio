@@ -1,74 +1,156 @@
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
-.contact-wrapper{
-    height: 100vh;
-}
-.section-container{
+.contact-wrapper {
     width: 100%;
-    /*  */
-}
-.section-container form{
-    width: 100%;
-    margin: 1.5rem;
+    min-height: 100vh;
+    padding: 5rem 8% 3rem;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    gap: 1rem;
-
-}
-.section-container form input {
-    width: 30%;
-    height: 2rem;
-    border-radius: .2rem;
-    outline: none;
-    border:2px solid white;
-    background-color: transparent;
-   
 }
 
-.section-container form textarea {
-  width: 30%;
-  border-radius: .2rem;
-  outline: none;
-  border:2px solid white;
-  background-color: transparent;
-  padding: .5rem;
-  color: white; /* text visible */
-  resize: none; /* optional: prevent drag resize */
+.contact-wrapper .section-heading {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.contact-subtitle {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+    text-align: center;
+    margin-bottom: 1.8rem;
+}
+
+.contact-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.contact-details p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95rem;
+}
+
+.contact-details a {
+    color: #C084FC;
+    text-decoration: none;
+    margin-left: 0.4rem;
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: white;
+}
+
+.section-container {
+    width: 100%;
+    max-width: 650px;
+    padding: 2rem;
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.section-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
 }
 
 .section-container form input,
 .section-container form textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.04);
+    color: white;
+    font-family: inherit;
+    font-size: 0.95rem;
     transition: border-color 0.3s ease,
                 box-shadow 0.3s ease;
 }
 
+.section-container form input {
+    height: 50px;
+}
+
+.section-container form textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.section-container form input::placeholder,
+.section-container form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
 
 .section-container form input:focus,
 .section-container form textarea:focus {
     border-color: #A855F7;
-
-    box-shadow:
-        0 0 12px rgba(168, 85, 247, 0.25);
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.2);
 }
 
-
-.send_btn{
-    margin: 0 1.5rem;
-   background-color: b;
+.send-btn {
+    width: 100%;
+    padding: 0.95rem;
+    border: 1px solid #A855F7;
+    border-radius: 8px;
+    background: #A855F7;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
-@media screen and (max-width: 770px) {
+.send-btn:hover:not(:disabled) {
+    background: transparent;
+    color: #C084FC;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(168, 85, 247, 0.2);
+}
 
-   .section-container form input {
-        width: 90%;
+.send-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-success {
+    color: #4ADE80;
+    text-align: center;
+}
+
+.form-error {
+    color: #F87171;
+    text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+    .contact-wrapper {
+        padding: 4rem 1.2rem 2rem;
     }
-    .section-container form textarea {
-    width: 90%;
-  }
 
+    .section-container {
+        padding: 1.2rem;
+    }
+
+    .contact-details {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.8rem;
+    }
+
+    .contact-details p {
+        font-size: 0.85rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .send-btn,
+    .contact-details a {
+        transition: none;
+    }
 }
