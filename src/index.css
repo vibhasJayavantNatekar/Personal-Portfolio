@@ -13,3 +13,32 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+button,
+a,
+.project-card,
+.skil-badge {
+    transition: all 0.3s ease-in-out;
+}
+
+button,
+.download-btn {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover,
+.download-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(168, 85, 247, 0.3);
+}

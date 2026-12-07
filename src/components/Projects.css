@@ -1,10 +1,10 @@
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
-.section-heading{
+.section-heading {
     padding: 0;
 }
 
@@ -16,7 +16,7 @@
 
 
 
-.project-container{
+.project-container {
 
     margin: .8rem 1.8rem;
     display: flex;
@@ -25,42 +25,67 @@
     justify-content: center;
     gap: 1rem;
     text-align: left;
-    
-} 
-.project-card{
-  padding: .7rem;
- 
-    border: 2px solid rgba(255,255,255,0.08);
+
+}
+
+.project-card {
+    padding: .7rem;
+
+    border: 2px solid rgba(255, 255, 255, 0.08);
     border-radius: 10px;
     width: 25%;
-     text-align: left;
+    text-align: left;
     background-color: #1A1A1A;
+
+    transition: transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
 }
-.img-container{
+
+.project-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #A855F7;
+
+    box-shadow:
+        0 15px 35px rgba(168, 85, 247, 0.18);
+}
+
+
+.img-container {
     align-items: center;
     text-align: center;
 }
 
-.tect-stack > p{
-    display: inline-block;
-  background: rgba(255, 255, 255, 0.08);
-  padding: 4px 10px;
-  margin: 3px;
-  border-radius: 8px;
-  font-size: 12px;
-  font-weight: 600;
-  color: #c9d4e0;
-  line-height: 1;
+.img-container img {
+    transition: transform 0.5s ease;
 }
-.btn-container{
-        display: flex;
+
+.project-card:hover .img-container img {
+    transform: scale(1.04);
+}
+
+.tect-stack>p {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 4px 10px;
+    margin: 3px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #c9d4e0;
+    line-height: 1;
+}
+
+.btn-container {
+    display: flex;
     flex-direction: row;
     justify-content: space-evenly;
 }
 
 .btn-container button {
     color: white;
-        padding: .8rem;
+    padding: .8rem;
     margin-top: .5rem;
     width: 40%;
     border-radius: .5rem;
@@ -69,9 +94,9 @@
 
 
 @media screen and (max-width: 770px) {
-.project-container{
-    margin: 0.8rem;
-}
+    .project-container {
+        margin: 0.8rem;
+    }
 
     .project-card {
         width: 96%;

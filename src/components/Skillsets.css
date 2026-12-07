@@ -39,11 +39,25 @@
     margin-left: 1rem; 
 
     margin-bottom: .5rem;
+     transition: all 0.3s ease;
+    cursor: pointer;
 
 }
 .skil-badge span{
     padding-right: 0.3rem;
 }
+
+.skil-badge:hover {
+    transform: translateY(-5px) scale(1.04);
+
+    background: #A855F7;
+
+    color: white;
+
+    box-shadow:
+        0 8px 20px rgba(168, 85, 247, 0.25);
+}
+
 .tools{
      margin: 2rem; 
 }

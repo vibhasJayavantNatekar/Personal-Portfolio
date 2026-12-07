@@ -41,6 +41,21 @@
   resize: none; /* optional: prevent drag resize */
 }
 
+.section-container form input,
+.section-container form textarea {
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+.section-container form input:focus,
+.section-container form textarea:focus {
+    border-color: #A855F7;
+
+    box-shadow:
+        0 0 12px rgba(168, 85, 247, 0.25);
+}
+
 
 .send_btn{
     margin: 0 1.5rem;

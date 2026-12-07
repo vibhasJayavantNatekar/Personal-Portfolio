@@ -12,15 +12,7 @@
     height: 70vh;
         
 }
-.my-self{
-    padding: 1.8rem;
-     margin:0 8rem; 
-    align-items: center;
-    width: 60%;
-     
 
-
-}
 .my-self h1 ,.section-heading {
     padding-bottom: 2rem;
     text-align: center;
@@ -28,10 +20,40 @@
    
     font-size: xx-large;
 }
-.my-self p{
-    font-size: larger;
-    line-height: 1.8;
-    font-style: oblique;
+
+
+.my-self {
+    padding: 1.8rem;
+    margin: 0 8rem;
+    align-items: center;
+    width: 60%;
+}
+
+.my-self p {
+    font-size: 1.15rem;
+    line-height: 1.9;
+    font-style: normal;
+    color: rgba(255, 255, 255, 0.8);
+    letter-spacing: 0.3px;
+}
+
+.my-self p .name {
+    color: #A855F7;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.my-self p .name:hover {
+    color: #c084fc;
+}
+
+.profile-avatar {
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.profile-avatar:hover {
+    transform: translateY(-6px) scale(1.02);
+    filter: drop-shadow(0 10px 20px rgba(168, 85, 247, 0.2));
 }
  
 
