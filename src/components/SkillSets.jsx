@@ -19,7 +19,7 @@ const SkillSets = () => {
                 <div className="skill-container">
                      
                      <h2 className='skil-badge' ><span></span> <span>Gen AI</span> </h2>
-                     <h2 className='skil-badge' ><span><Llm/></span> <span>LLM</span> </h2>
+                     <h2 className='skil-badge' ><span></span> <span>LLM</span> </h2>
                      <h2 className='skil-badge' ><span></span> <span>RAG</span> </h2>
                      <h2 className='skil-badge' ><span></span> <span>LLM</span> </h2>
                      <h2 className='skil-badge' ><span></span> <span>AI Integration</span> </h2>
