@@ -10,7 +10,7 @@ const Resume = () => {
             <h1 className="section-heading">
                 My <span className="name">Resume</span>
             </h1>
-
+            
             <motion.div
                 className="resume-container"
                 initial={{ opacity: 0, y: 35 }}
