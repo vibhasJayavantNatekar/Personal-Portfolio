@@ -1,6 +1,6 @@
 import './Resume.css'
 import Resumepdf from '../assets/Vibhas_Natekar_Resume.pdf'
-import Resumeimg from '../assets/Resume.png'
+import Resumeimg from '../assets/Vibhas_Natekar_Resume.jpg'
 import { motion } from 'motion/react'
 
 const Resume = () => {
