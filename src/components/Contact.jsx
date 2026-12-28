@@ -53,6 +53,7 @@ const Contact = () => {
                     transition={{ duration: 0.6 }}
                 >
                     <h3>Let's connect</h3>
+
                     <p className="contact-description">
                         I'm always interested in discussing new projects,
                         development opportunities, and ideas.
@@ -85,13 +86,13 @@ const Contact = () => {
                 </motion.div>
 
                 <motion.div
-                    className="section-container"
+                    className="contact-form-card"
                     initial={{ opacity: 0, x: 25 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
                 >
-                    <h3>Send me a message</h3>
+                    <h3 className="form-heading">Send me a message</h3>
 
                     <form ref={form} onSubmit={sendEmail}>
                         <input
