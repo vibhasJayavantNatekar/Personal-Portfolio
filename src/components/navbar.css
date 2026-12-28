@@ -1,196 +1,195 @@
-* {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-
-}
+/* Navbar */
 
 .nav-container {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    margin: 1.8rem 5.8rem;
-    height: 2.8rem;
-
-
-}
-
-.cancel-icon {
-    text-align: right;
-}
-
-.logo {
-    color: #B983FF;
-
-}
-
-.menu-icon {
-    display: none;
-}
-
-.nav-items,
-.side-bar {
-    display: flex;
-    /* text-align: center; */
-    /* max-height: 20px; */
-}
-
-
-
-
-.nav-items a li {
-    transition: color 0.3s ease;
-}
-
-.nav-items a:hover li {
-    color: #B983FF;
-    transform: translateY(-2px);
-}
-
-.side-bar {
-    gap: 1.2rem;
-    flex-direction: column;
-    height: 100vh;
-    width: 80%;
-    font-size: large;
-    background-color: #000000b3;
-    z-index: 2;
-}
-
-.nav-items li,
-.side-bar li {
-    color: beige;
-    list-style: none;
-    padding: 0 2rem;
-
-
-
-}
-
-.side-bar li {
-    margin-right: 2rem;
-}
-
-.git-btn {
-    background-color: rgba(7, 76, 179, 0.452);
-    padding: .2rem;
-    border: 2px solid rgb(84, 84, 170);
-    border-radius: .5rem;
-
-}
-
-
-/* ///
- */
-
-
-
- /* Navbar */
-.navbar {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
+    height: 75px;
     z-index: 1000;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
 
-    padding: 15px 8%;
+    padding: 0 8%;
 
-    background: rgba(15, 15, 15, 0.75);
+    background: rgba(16, 16, 20, 0.85);
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
 
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-
-    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
+/* Logo */
 
-.nav-items a {
-    text-decoration: none;
-}
-
-.nav-items li {
-    list-style: none;
-    position: relative;
-
-    color: #d1d1d1;
+.logo {
+    color: #B983FF;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+    cursor: pointer;
     transition: color 0.3s ease;
 }
 
+.logo:hover {
+    color: #C084FC;
+}
 
-.nav-items a:not(.git-btn) li::after{
+/* Desktop Navigation */
+
+.nav-items {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    list-style: none;
+}
+
+.nav-items li a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #c7c7cc;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Hover Effect */
+
+.nav-items li a:not(.git-btn)::after {
     content: "";
-
     position: absolute;
-    bottom: -6px;
+    bottom: -7px;
     left: 0;
 
     width: 0;
     height: 2px;
 
     background: #A855F7;
-
     transition: width 0.3s ease;
 }
 
-.nav-items a:hover li {
-    color: #c084fc;
-    transform: translateY(-2px);
+.nav-items li a:hover {
+    color: #C084FC;
 }
 
-.nav-items a:not(.git-btn):hover li::after {
+.nav-items li a:hover::after {
     width: 100%;
 }
 
-
-
+/* GitHub Button */
 
 .git-btn {
-    background-color: rgba(7, 76, 179, 0.452);
-    padding: .4rem;
-    border: 2px solid rgb(84, 84, 170);
-    border-radius: .5rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 17px;
+
+    color: #ffffff !important;
+    text-decoration: none;
+
+    border: 1px solid rgba(168, 85, 247, 0.6);
+    border-radius: 6px;
+
+    background: rgba(168, 85, 247, 0.08);
+
     transition: all 0.3s ease;
 }
 
 .git-btn:hover {
-    background-color: rgba(168, 85, 247, 0.15);
+    background: #A855F7;
     border-color: #A855F7;
+    transform: translateY(-2px);
 }
 
+/* Mobile Menu Icons */
 
-.logo {
-    transition: transform 0.3s ease;
+.menu-icon,
+.cancel-icon {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #C084FC;
+    font-size: 2rem;
+    cursor: pointer;
 }
 
-.logo:hover {
-    transform: scale(1.05);
-}
 
 
 @media screen and (max-width: 770px) {
+
     .nav-container {
-        margin: .6rem;
-
-
+        height: 65px;
+        padding: 0 6%;
     }
 
+    .menu-icon {
+        display: block;
+    }
 
     .nav-items {
         display: none;
     }
 
-    .menu-icon {
+    .side-bar {
+        position: fixed;
+        top: 0;
+        right: 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2rem;
+
+        width: 75%;
+        max-width: 320px;
+        height: 100vh;
+
+        padding: 2rem 1.5rem;
+
+        background: #17171e;
+        border-left: 1px solid rgba(255, 255, 255, 0.08);
+
+        list-style: none;
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .cancel-icon {
         display: block;
-        color: #B983FF;
+        align-self: flex-end;
     }
 
-    .git-btn {
-        display: none;
+    .side-bar li a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        color: #e5e5e5;
+        text-decoration: none;
+        font-size: 1.05rem;
     }
 
+    .side-bar li a:hover {
+        color: #C084FC;
+    }
+
+    .side-bar .git-btn {
+        margin-top: 1rem;
+    }
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-items li a,
+    .git-btn,
+    .logo {
+        transition: none;
+    }
 }
