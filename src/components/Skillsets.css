@@ -1,105 +1,139 @@
 .skillsets-wrapper {
     width: 100%;
-    padding: 4rem 0;
+    max-width: none;
+    margin: 4rem 0 0;
+    padding: 4rem 9%;
+    background: #101014;
 }
+
+/* Headings */
 
 .skill-heading {
     text-align: center;
     font-size: clamp(2rem, 3vw, 2.7rem);
     font-weight: 700;
-    margin-bottom: 2.5rem;
+    letter-spacing: -1px;
+    margin-bottom: 3rem;
 }
 
+/* Skill Groups */
+
 .skill-groups {
-    display: flex;
-    flex-direction: column;
-    gap: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
 }
 
 .skill-group {
-    text-align: center;
+    padding: 2rem;
+    background: #17171E;
+    border: 1px solid #292933;
+    border-radius: 10px;
+
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.skill-group:hover {
+    border-color: rgba(168, 85, 247, 0.5);
+    transform: translateY(-4px);
 }
 
 .skill-group h2 {
-    color: rgba(255, 255, 255, 0.85);
-    font-size: 1.15rem;
-    font-weight: 500;
-    margin-bottom: 1.2rem;
+    color: #F5F5F5;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
 }
+
+/* Skill Badges */
 
 .skill-container {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
-    padding: 0 2rem;
+    gap: 0.75rem;
 }
 
 .skill-badge {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 0.55rem;
-    padding: 0.75rem 1.2rem;
-    border: 1px solid rgba(168, 85, 247, 0.55);
-    border-radius: 30px;
-    background: rgba(168, 85, 247, 0.06);
-    color: rgba(255, 255, 255, 0.85);
-    font-size: 0.95rem;
+    gap: 8px;
+
+    padding: 0.65rem 0.9rem;
+
+    border: 1px solid #30303A;
+    border-radius: 6px;
+
+    background: #1E1E27;
+    color: #D4D4D8;
+
+    font-size: 0.9rem;
     font-weight: 500;
-    transition: transform 0.3s ease, background 0.3s ease,
-                box-shadow 0.3s ease, border-color 0.3s ease;
+
+    transition: all 0.25s ease;
     cursor: default;
 }
 
 .skill-badge span {
     display: flex;
     align-items: center;
-    font-size: 1.15rem;
     color: #C084FC;
+    font-size: 1.1rem;
 }
 
 .skill-badge:hover {
-    transform: translateY(-5px);
-    background: rgba(168, 85, 247, 0.16);
-    border-color: #C084FC;
-    box-shadow: 0 8px 22px rgba(168, 85, 247, 0.18);
+    color: #FFFFFF;
+    border-color: #A855F7;
+    background: rgba(168, 85, 247, 0.1);
 }
 
+/* Tools */
+
 .tools {
-    margin-top: 4rem;
+    margin-top: 5rem;
+}
+
+.tools .skill-heading {
+    margin-bottom: 2rem;
 }
 
 .tools .skill-container {
-    row-gap: 1rem;
+    justify-content: center;
 }
 
+/* Tablet */
+
 @media screen and (max-width: 768px) {
+
     .skillsets-wrapper {
         padding: 3rem 0;
     }
 
-    .skill-container {
-        padding: 0 0.5rem;
-        gap: 0.75rem;
+    .skill-groups {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .skill-group {
+        padding: 1.5rem;
     }
 
     .skill-badge {
-        padding: 0.65rem 0.9rem;
+        padding: 0.6rem 0.8rem;
         font-size: 0.85rem;
     }
 
-    .skill-group h2 {
-        font-size: 1rem;
+    .tools {
+        margin-top: 3.5rem;
     }
 
-    .tools {
-        margin-top: 3rem;
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {
+
+    .skill-group,
     .skill-badge {
         transition: none;
     }
+
 }

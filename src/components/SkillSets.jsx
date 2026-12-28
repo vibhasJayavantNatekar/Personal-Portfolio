@@ -88,9 +88,9 @@ const SkillSets = () => {
     return (
         <section className="skillsets-wrapper">
 
-            <h1 className="skill-heading">
+            <h2 className="skill-heading">
                 My <span className="name">Skills</span>
-            </h1>
+            </h2>
 
             <div className="skill-groups">
 
@@ -120,9 +120,9 @@ const SkillSets = () => {
 
             <div className="tools">
 
-                <h1 className="skill-heading">
+                <h2 className="skill-heading">
                     Tools I <span className="name">Use</span>
-                </h1>
+                </h2>
 
                 <div className="skill-container">
                     {tools.map((tool, index) => (

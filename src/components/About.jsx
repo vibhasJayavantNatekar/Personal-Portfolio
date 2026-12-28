@@ -21,20 +21,26 @@ const About = () => {
             Know Who <span className="name">I Am</span>
           </h1>
 
-          <p>
-            Hi everyone! I'm <span className="name">Vibhas Natekar</span>,
-            from Maharashtra, India. I'm a <span className="name">BCA Graduate</span>
-            and <span className="name">Full Stack Developer</span> passionate
-            about building modern, responsive, and scalable web applications.
+          <div className="about-description">
+    <p>
+        Hi, I'm <span className="name">Vibhas Natekar</span>,
+        a BCA Graduate from Maharashtra, India, and a
+        <span className="name"> Full Stack Developer</span>
+        passionate about building modern and responsive web applications.
+    </p>
 
-            I specialize in the <span className="name">MERN Stack</span>,
-            with hands-on experience in developing RESTful APIs,
-            managing databases, and implementing secure authentication.
+    <p>
+        I primarily work with the <span className="name">MERN Stack</span>,
+        building RESTful APIs, working with databases, and implementing
+        authentication systems.
+    </p>
 
-            I'm also exploring <span className="name">Generative AI</span>,
-            including <span className="name">LLMs, RAG, and AI Agents</span>,
-            to build intelligent applications that solve real-world problems.
-          </p>
+    <p>
+        Currently, I'm exploring <span className="name">Generative AI</span>,
+        including LLMs, RAG, and AI integration to understand how AI
+        can make web applications more intelligent.
+    </p>
+</div>
 
         </motion.div>
 

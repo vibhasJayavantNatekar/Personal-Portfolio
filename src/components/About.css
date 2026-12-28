@@ -1,43 +1,56 @@
 .about-wrapper {
     width: 100%;
-    padding: 5rem 8% 3rem;
+    padding: 6rem 9% 3rem;
+    background: #15151C;
+}
+/* About Layout */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    align-items: center;
+    gap: 5rem;
+
+    max-width: 1200px;
+    margin: auto;
 }
 
-.about-wrapper .about-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 4rem;
-    min-height: 60vh;
-}
+/* About Content */
 
 .my-self {
-    width: 60%;
-    padding: 1rem 0;
+    width: 100%;
 }
 
-.my-self h1,
-.section-heading {
+.my-self .section-heading {
     font-size: clamp(2rem, 3vw, 2.7rem);
     font-weight: 700;
-    margin-bottom: 2rem;
+    margin-bottom: 2.5rem;
     text-align: left;
+    letter-spacing: -1px;
 }
 
-.my-self p {
+.about-description {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.about-description p {
+    color: #A1A1AA;
     font-size: 1.05rem;
-    line-height: 2;
-    color: rgba(255, 255, 255, 0.8);
-    letter-spacing: 0.3px;
+    line-height: 1.9;
+    letter-spacing: 0.1px;
 }
 
-.my-self p .name {
-    color: #B983FF;
+.about-description .name {
+    color: #C084FC;
     font-weight: 600;
 }
 
+/* Profile Image */
+
 .profile-container {
-    width: 40%;
+    width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -45,43 +58,66 @@
 
 .profile-avatar {
     width: 100%;
-    max-width: 320px;
-    height: 350px;
+    max-width: 340px;
+    height: 390px;
+
     object-fit: cover;
-    border-radius: 1.2rem;
-    border: 2px solid rgba(185, 131, 255, 0.5);
-    box-shadow: 0 10px 35px rgba(168, 85, 247, 0.15);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-radius: 12px;
+
+    border: 1px solid rgba(168, 85, 247, 0.35);
+
+    transition: transform 0.35s ease,
+                border-color 0.35s ease;
 }
 
 .profile-avatar:hover {
-    transform: translateY(-7px) rotate(1deg) scale(1.02);
-    box-shadow: 0 18px 45px rgba(168, 85, 247, 0.28);
+    transform: translateY(-5px);
+    border-color: #A855F7;
 }
 
+/* Tablet */
+
+@media screen and (max-width: 900px) {
+
+    .about-wrapper {
+        padding: 5rem 6% 3rem;
+    }
+
+    .about-container {
+        gap: 3rem;
+        grid-template-columns: 1.3fr 0.8fr;
+    }
+
+    .profile-avatar {
+        height: 330px;
+    }
+}
+
+/* Mobile */
+
 @media screen and (max-width: 768px) {
+
     .about-wrapper {
         padding: 4rem 1.5rem 2rem;
     }
 
-    .about-wrapper .about-container {
+    .about-container {
+        display: flex;
         flex-direction: column-reverse;
         gap: 2rem;
-        min-height: auto;
     }
 
-    .my-self,
-    .profile-container {
+    .my-self {
         width: 100%;
     }
 
-    .my-self h1,
-    .section-heading {
+    .my-self .section-heading {
         text-align: center;
+        margin-bottom: 1.8rem;
     }
 
-    .my-self p {
-        font-size: 1rem;
+    .about-description p {
+        font-size: 0.98rem;
         line-height: 1.8;
         text-align: center;
     }
