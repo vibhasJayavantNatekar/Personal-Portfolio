@@ -5,12 +5,16 @@ import { motion } from 'motion/react'
 
 const Resume = () => {
     return (
-        <section id="resume" className="section-wrapper resume-wrapper">
+        <section id="resume" className="resume-wrapper">
+            <div className="resume-header">
+                <h2 className="section-heading">
+                    My <span className="name">Resume</span>
+                </h2>
+                <p className="resume-subtitle">
+                    Explore my skills, experience, education, and technical background.
+                </p>
+            </div>
 
-            <h1 className="section-heading">
-                My <span className="name">Resume</span>
-            </h1>
-            
             <motion.div
                 className="resume-container"
                 initial={{ opacity: 0, y: 35 }}
@@ -18,7 +22,6 @@ const Resume = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.7 }}
             >
-
                 <div className="resume-preview">
                     <img
                         src={Resumeimg}
@@ -32,12 +35,9 @@ const Resume = () => {
                     download="Vibhas_Natekar_Resume.pdf"
                     className="download-btn"
                 >
-                    Download Resume
-                    <span> ↓</span>
+                    Download Resume <span>↓</span>
                 </a>
-
             </motion.div>
-
         </section>
     )
 }
