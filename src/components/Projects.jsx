@@ -39,13 +39,19 @@ const Projects = () => {
     return (
         <section id="projects" className="project-wrapper">
 
-            <h1 className="section-heading">
-                My Recent <span className="name">Work</span>
-            </h1>
+            <div className="project-header">
+                
 
-            <p className="project-subtitle">
-                Here are some of the projects I've worked on recently.
-            </p>
+                <span className="project-label">WHAT I'VE BUILT</span>
+<h1 className="section-heading">My Recent <span className="name">Work</span></h1>
+
+               
+
+                <p className="project-subtitle">
+                    A selection of projects I've built while exploring
+                    web development and solving practical problems.
+                </p>
+            </div>
 
             <div className="project-container">
 
@@ -53,10 +59,10 @@ const Projects = () => {
                     <motion.article
                         className="project-card"
                         key={project.title}
-                        initial={{ opacity: 0, y: 35 }}
+                        initial={{ opacity: 0, y: 25 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 0.5, delay: index * 0.15 }}
+                        transition={{ duration: 0.5, delay: index * 0.12 }}
                     >
 
                         <div className="img-container">
@@ -90,7 +96,7 @@ const Projects = () => {
                                     rel="noopener noreferrer"
                                     className="project-link"
                                 >
-                                    GitHub
+                                    GitHub ↗
                                 </a>
 
                                 <a
@@ -99,7 +105,7 @@ const Projects = () => {
                                     rel="noopener noreferrer"
                                     className="project-link live-link"
                                 >
-                                    Live Demo
+                                    Live Demo ↗
                                 </a>
 
                             </div>
