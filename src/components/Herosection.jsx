@@ -17,16 +17,12 @@ const Herosection = () => {
 
                     <p className="hero-greeting">
                         <span className="greeting-line"></span>
-                        Hello, I'm Vibhas
+                        Hello, 
                     </p>
 
                     <h1>
-                        Building Digital
-                        <br />
-                        Experiences with
-                        <br />
-                        <span className="name">Code & Creativity.</span>
-                    </h1>
+    I'm <span className="name">Vibhas Natekar</span>
+</h1>
 
                     <h2 className="title">
                         Full Stack Developer
