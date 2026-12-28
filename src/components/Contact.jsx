@@ -34,93 +34,113 @@ const Contact = () => {
 
     return (
         <section id="contact" className="contact-wrapper">
-
-            <h1 className="section-heading">
-                Get In <span className="name">Touch</span>
-            </h1>
-
-            <p className="contact-subtitle">
-                Have a project or opportunity in mind?
-                Let's build something together.
-            </p>
-
-            <div className="contact-details">
-                <p>
-                    Email:
-                    <a href="mailto:natekarvibhas@gmail.com">
-                        natekarvibhas@gmail.com
-                    </a>
-                </p>
-
-                <p>
-                    Phone:
-                    <a href="tel:+919503250265">
-                        +91 9503250265
-                    </a>
+            <div className="contact-header">
+                <h2 className="section-heading">
+                    Get In <span className="name">Touch</span>
+                </h2>
+                <p className="contact-subtitle">
+                    Have a project or opportunity in mind?
+                    Let's build something together.
                 </p>
             </div>
 
-            <motion.div
-                className="section-container"
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6 }}
-            >
+            <div className="contact-content">
+                <motion.div
+                    className="contact-info"
+                    initial={{ opacity: 0, x: -25 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.6 }}
+                >
+                    <h3>Let's connect</h3>
+                    <p className="contact-description">
+                        I'm always interested in discussing new projects,
+                        development opportunities, and ideas.
+                        Feel free to reach out.
+                    </p>
 
-                <form ref={form} onSubmit={sendEmail}>
+                    <div className="contact-details">
+                        <div className="contact-item">
+                            <span className="contact-icon">@</span>
+                            <div>
+                                <span className="contact-label">Email</span>
+                                <a href="mailto:natekarvibhas@gmail.com">
+                                    natekarvibhas@gmail.com
+                                </a>
+                            </div>
+                        </div>
 
-                    <input
-                        type="text"
-                        placeholder="Your Name"
-                        name="name"
-                        aria-label="Your name"
-                        required
-                    />
+                        <div className="contact-item">
+                            <span className="contact-icon">☎</span>
+                            <div>
+                                <span className="contact-label">Phone</span>
+                                <a href="tel:+919503250265">
+                                    +91 9503250265
+                                </a>
+                            </div>
+                        </div>
+                    </div>
 
-                    <input
-                        type="email"
-                        placeholder="Your Email"
-                        name="email"
-                        aria-label="Your email"
-                        required
-                    />
+                    <FindMe />
+                </motion.div>
 
-                    <textarea
-                        placeholder="Tell me about your message..."
-                        name="message"
-                        aria-label="Your message"
-                        rows="6"
-                        required
-                    />
+                <motion.div
+                    className="section-container"
+                    initial={{ opacity: 0, x: 25 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.6 }}
+                >
+                    <h3>Send me a message</h3>
 
-                    <button
-                        type="submit"
-                        className="send-btn"
-                        disabled={loading}
-                    >
-                        {loading ? 'Sending...' : 'Send Message'}
-                        {!loading && <span> →</span>}
-                    </button>
+                    <form ref={form} onSubmit={sendEmail}>
+                        <input
+                            type="text"
+                            placeholder="Your Name"
+                            name="name"
+                            aria-label="Your name"
+                            required
+                        />
 
-                    {status === 'success' && (
-                        <p className="form-success">
-                            Message sent successfully!
-                        </p>
-                    )}
+                        <input
+                            type="email"
+                            placeholder="Your Email"
+                            name="email"
+                            aria-label="Your email"
+                            required
+                        />
 
-                    {status === 'error' && (
-                        <p className="form-error">
-                            Something went wrong. Please try again.
-                        </p>
-                    )}
+                        <textarea
+                            placeholder="Tell me about your message..."
+                            name="message"
+                            aria-label="Your message"
+                            rows="6"
+                            required
+                        />
 
-                </form>
+                        <button
+                            type="submit"
+                            className="send-btn"
+                            disabled={loading}
+                        >
+                            {loading ? 'Sending...' : 'Send Message'}
+                            {!loading && <span> →</span>}
+                        </button>
 
-            </motion.div>
+                        {status === 'success' && (
+                            <p className="form-success">
+                                Message sent successfully!
+                            </p>
+                        )}
 
-            <FindMe />
-
+                        {status === 'error' && (
+                            <p className="form-error">
+                                Something went wrong. Please try again.
+                            </p>
+                        )}
+                    </form>
+                </motion.div>
+            </div>
         </section>
     )
 }

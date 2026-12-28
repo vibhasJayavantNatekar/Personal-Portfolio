@@ -1,75 +1,63 @@
-.footer-wrapper {
+.findme-wrapper {
     width: 100%;
-    padding: 1.5rem 8%;
-    margin-top: 3rem;
-    background: rgba(20, 20, 20, 0.95);
-    border-top: 1px solid rgba(168, 85, 247, 0.2);
+    margin-top: 2.5rem;
+    text-align: left;
 }
 
-.footer-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 1.2rem;
-}
-
-.footer-credit,
-.copy {
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 0.9rem;
-}
-
-.footer-credit span {
-    color: #C084FC;
+.findme-heading {
+    color: #F5F5F5;
+    font-size: 1.2rem;
     font-weight: 600;
+    margin-bottom: 0.6rem;
 }
 
-.copy {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
+.findme-description {
+    color: #9999A3;
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
 }
 
-.social-icons {
+.social-links {
     display: flex;
     align-items: center;
     gap: 1rem;
 }
 
-.social-icons a {
+.social-link {
+    width: 48px;
+    height: 48px;
     display: flex;
-    align-items: center;
     justify-content: center;
-    color: rgba(255, 255, 255, 0.8);
+    align-items: center;
+    border: 1px solid #383842;
+    border-radius: 8px;
+    background: #1B1B24;
+    color: #C084FC;
     font-size: 1.5rem;
-    transition: color 0.3s ease, transform 0.3s ease;
+    text-decoration: none;
+    transition: all 0.3s ease;
 }
 
-.social-icons a:hover {
-    color: #C084FC;
+.social-link:hover {
+    color: #fff;
+    background: #A855F7;
+    border-color: #A855F7;
     transform: translateY(-4px);
 }
 
-@media screen and (max-width: 650px) {
-    .footer-wrapper {
-        padding: 1.5rem 1rem;
-    }
+.social-link:focus-visible {
+    outline: 2px solid #C084FC;
+    outline-offset: 4px;
+}
 
-    .footer-container {
-        flex-direction: column;
-        text-align: center;
-        gap: 1rem;
-    }
-
-    .footer-credit,
-    .copy {
-        font-size: 0.85rem;
+@media (max-width: 768px) {
+    .findme-wrapper {
+        margin-top: 2rem;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .social-icons a {
+    .social-link {
         transition: none;
     }
 }
