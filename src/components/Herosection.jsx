@@ -3,91 +3,80 @@ import Illustrate from '../assets/illustrate.png'
 import { motion } from 'motion/react'
 
 const Herosection = () => {
-  return (
-    <div className="hero-container">
+    return (
+        <section className="hero-container" id="home">
 
-      <motion.div
-        className="hero-right"
-        initial={{ opacity: 0, x: -40 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
-      >
+            <motion.div
+                className="hero-right"
+                initial={{ opacity: 0, y: 25 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, ease: "easeOut" }}
+            >
 
-        <div className="heading-container">
+                <div className="heading-container">
 
-          <motion.p
-            className="hero-greeting"
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2, duration: 0.6 }}
-          >
-            Hello, Welcome to my portfolio
-          </motion.p>
+                    <p className="hero-greeting">
+                        <span className="greeting-line"></span>
+                        Hello, I'm Vibhas
+                    </p>
 
-          <h1>
-            I'm <span className="name">Vibhas Natekar</span>
-          </h1>
+                    <h1>
+                        Building Digital
+                        <br />
+                        Experiences with
+                        <br />
+                        <span className="name">Code & Creativity.</span>
+                    </h1>
 
-          <h2 className="title">
-            Full Stack Developer
-          </h2>
+                    <h2 className="title">
+                        Full Stack Developer
+                    </h2>
 
-          <p className="hero-description">
-            Building modern web applications with MERN Stack
-            and exploring the possibilities of Generative AI.
-          </p>
+                    <p className="hero-description">
+                        I'm a BCA graduate passionate about building
+                        modern web applications using the MERN stack.
+                        Currently exploring Generative AI to create
+                        smarter and more useful applications.
+                    </p>
 
-        </div>
+                </div>
 
-        <div className="btn-container">
+                <div className="btn-container">
 
-          <button
-            onClick={() =>
-              document.getElementById("resume")?.scrollIntoView({
-                behavior: "smooth"
-              })
-            }
-          >
-            View Resume
-          </button>
+                    <a href="#projects" className="primary-btn">
+                        Explore My Work <span>↗</span>
+                    </a>
 
-          <button
-            onClick={() =>
-              document.getElementById("contact")?.scrollIntoView({
-                behavior: "smooth"
-              })
-            }
-          >
-            Contact Me
-          </button>
+                    <a href="#contact" className="secondary-btn">
+                        Let's Connect
+                    </a>
 
-        </div>
+                </div>
 
-      </motion.div>
+                <div className="hero-availability">
+                    <span className="availability-dot"></span>
+                    Open to opportunities
+                </div>
 
-      <motion.div
-        className="hero-left"
-        initial={{ opacity: 0, scale: 0.9 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 1, delay: 0.3 }}
-      >
+            </motion.div>
 
-        <motion.img
-          src={Illustrate}
-          alt="Developer illustration"
-          className="dev-img"
-          animate={{ y: [0, -12, 0] }}
-          transition={{
-            duration: 4,
-            repeat: Infinity,
-            ease: "easeInOut"
-          }}
-        />
+            <motion.div
+                className="hero-left"
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.9, delay: 0.2 }}
+            >
 
-      </motion.div>
+                <img
+                    src={Illustrate}
+                    alt="Illustration representing web development"
+                    className="dev-img"
+                />
 
-    </div>
-  )
+            </motion.div>
+
+        </section>
+    )
 }
 
 export default Herosection
