@@ -1,58 +1,59 @@
 .findme-wrapper {
-    width: 100%;
-    margin-top: 2.5rem;
-    text-align: left;
+  width: 100%;
+  margin-top: 2.5rem;
+  text-align: left;
 }
 
 .findme-heading {
-    color: #F5F5F5;
-    font-size: 1.2rem;
-    font-weight: 600;
-    margin-bottom: 0.6rem;
+  color: var(--color-charcoal);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
 }
 
 .findme-description {
-    color: #9999A3;
-    font-size: 0.95rem;
-    line-height: 1.7;
-    margin-bottom: 1.2rem;
+  color: var(--color-charcoal);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
 }
 
 .social-links {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
 
 .social-link {
-    width: 46px;
-    height: 46px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 1px solid #383842;
-    border-radius: 8px;
-    background: #1B1B24;
-    color: #C084FC;
-    font-size: 1.5rem;
-    text-decoration: none;
-    transition: all 0.3s ease;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--color-ivory);
+  color: var(--color-slate);
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+
 }
 
 .social-link:hover {
-    color: #fff;
-    background: #A855F7;
-    border-color: #A855F7;
-    transform: translateY(-4px);
+  color: var(--color-ivory);
+  background: var(--color-slate);
+  border-color: var(--color-slate);
+  transform: translateY(-4px);
 }
 
 .social-link:focus-visible {
-    outline: 2px solid #C084FC;
-    outline-offset: 4px;
+  outline: 2px solid var(--color-slate);
+  outline-offset: 4px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .social-link {
-        transition: none;
-    }
+  .social-link {
+    transition: none;
+  }
 }

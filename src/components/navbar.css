@@ -14,17 +14,18 @@
 
     padding: 0 8%;
 
-    background: rgba(16, 16, 20, 0.85);
+
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
 
-    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+
+    background: rgba(255, 255, 227, 0.92);
+    border-bottom: 1px solid var(--border-color);
 }
 
-/* Logo */
 
 .logo {
-    color: #B983FF;
+   color: var(--color-slate);
     font-size: 1.8rem;
     font-weight: 700;
     letter-spacing: -1px;
@@ -33,10 +34,9 @@
 }
 
 .logo:hover {
-    color: #C084FC;
+    color: var(--color-charcoal);
 }
 
-/* Desktop Navigation */
 
 .nav-items {
     display: flex;
@@ -50,7 +50,7 @@
     align-items: center;
     gap: 7px;
 
-    color: #c7c7cc;
+    color: var(--color-charcoal);
     text-decoration: none;
     font-size: 0.95rem;
     font-weight: 500;
@@ -59,7 +59,7 @@
     transition: color 0.3s ease;
 }
 
-/* Hover Effect */
+
 
 .nav-items li a:not(.git-btn)::after {
     content: "";
@@ -70,19 +70,18 @@
     width: 0;
     height: 2px;
 
-    background: #A855F7;
+   background: var(--color-slate);
     transition: width 0.3s ease;
 }
 
 .nav-items li a:hover {
-    color: #C084FC;
+    color: var(--color-slate);
 }
 
 .nav-items li a:hover::after {
     width: 100%;
 }
 
-/* GitHub Button */
 
 .git-btn {
     display: flex;
@@ -91,21 +90,27 @@
 
     padding: 9px 17px;
 
-    color: #ffffff !important;
+     color: var(--color-charcoal) !important;
     text-decoration: none;
-
-    border: 1px solid rgba(168, 85, 247, 0.6);
+border: 1px solid var(--color-slate);
     border-radius: 6px;
 
-    background: rgba(168, 85, 247, 0.08);
+    
+background: transparent;
 
     transition: all 0.3s ease;
+
+   
+
+
 }
 
 .git-btn:hover {
-    background: #A855F7;
-    border-color: #A855F7;
+   background: var(--color-slate);
+border-color: var(--color-slate);
+color: var(--color-ivory) !important;
     transform: translateY(-2px);
+
 }
 
 /* Mobile Menu Icons */
@@ -115,7 +120,7 @@
     display: none;
     background: transparent;
     border: none;
-    color: #C084FC;
+    color: var(--color-slate);
     font-size: 2rem;
     cursor: pointer;
 }
@@ -153,12 +158,13 @@
 
         padding: 2rem 1.5rem;
 
-        background: #17171e;
-        border-left: 1px solid rgba(255, 255, 255, 0.08);
+        background: var(--color-ivory);
+border-left: 1px solid var(--border-color);
 
         list-style: none;
         box-shadow: -10px 0 30px rgba(0, 0, 0, 0.3);
     }
+
 
     .cancel-icon {
         display: block;
@@ -170,13 +176,13 @@
         align-items: center;
         gap: 12px;
 
-        color: #e5e5e5;
+        color: var(--color-charcoal);
         text-decoration: none;
         font-size: 1.05rem;
     }
 
     .side-bar li a:hover {
-        color: #C084FC;
+       color: var(--color-slate);
     }
 
     .side-bar .git-btn {
@@ -187,6 +193,7 @@
 
 
 @media (prefers-reduced-motion: reduce) {
+
     .nav-items li a,
     .git-btn,
     .logo {

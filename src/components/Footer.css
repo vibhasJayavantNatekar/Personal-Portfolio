@@ -1,63 +1,115 @@
-.findme-wrapper {
+.footer-wrapper {
     width: 100%;
-    margin-top: 2.5rem;
-    text-align: left;
+    padding: 2rem 9%;
+    background: var(--color-charcoal);
+border-top: 1px solid var(--color-slate);
 }
 
-.findme-heading {
-    color: #F5F5F5;
-    font-size: 1.2rem;
-    font-weight: 600;
-    margin-bottom: 0.6rem;
+.footer-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
 }
 
-.findme-description {
-    color: #9999A3;
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-credit {
+   color: var(--color-ivory);
     font-size: 0.95rem;
-    margin-bottom: 1.2rem;
 }
 
-.social-links {
+.footer-credit span {
+    color: var(--color-slate);
+    font-weight: 600;
+}
+
+.footer-tagline {
+    color: var(--color-gray);
+    font-size: 0.85rem;
+}
+
+.footer-right {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: 2rem;
 }
 
-.social-link {
-    width: 48px;
-    height: 48px;
+.footer-socials {
     display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.footer-socials a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
     justify-content: center;
-    align-items: center;
-    border: 1px solid #383842;
-    border-radius: 8px;
-    background: #1B1B24;
-    color: #C084FC;
-    font-size: 1.5rem;
+    border-radius: 7px;
+   border: 1px solid var(--color-gray);
+background: var(--color-ivory);
+color: var(--color-slate);;
+    font-size: 1.25rem;
     text-decoration: none;
     transition: all 0.3s ease;
 }
 
-.social-link:hover {
-    color: #fff;
-    background: #A855F7;
-    border-color: #A855F7;
-    transform: translateY(-4px);
+.footer-socials a:hover {
+  background: var(--color-slate);
+border-color: var(--color-slate);
+color: var(--color-ivory);
+    transform: translateY(-3px);
 }
 
-.social-link:focus-visible {
-    outline: 2px solid #C084FC;
+.footer-copy {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--color-gray);
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.footer-copy svg {
+    font-size: 0.9rem;
+}
+
+.footer-socials a:focus-visible {
+    outline: 2px solid var(--color-ivory);
     outline-offset: 4px;
 }
 
 @media (max-width: 768px) {
-    .findme-wrapper {
-        margin-top: 2rem;
+    .footer-wrapper {
+        padding: 2rem 1.2rem;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .footer-content {
+        align-items: center;
+    }
+
+    .footer-right {
+        flex-direction: column;
+        gap: 1rem;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .social-link {
+    .footer-socials a {
         transition: none;
     }
 }

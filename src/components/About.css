@@ -1,7 +1,7 @@
 .about-wrapper {
     width: 100%;
     padding: 6rem 9% 3rem;
-    background: #15151C;
+   background: var(--color-gray);
 }
 /* About Layout */
 
@@ -36,14 +36,14 @@
 }
 
 .about-description p {
-    color: #A1A1AA;
+    color: var(--color-charcoal);
     font-size: 1.05rem;
     line-height: 1.9;
     letter-spacing: 0.1px;
 }
 
 .about-description .name {
-    color: #C084FC;
+    color: var(--color-slate);
     font-weight: 600;
 }
 
@@ -64,7 +64,7 @@
     object-fit: cover;
     border-radius: 12px;
 
-    border: 1px solid rgba(168, 85, 247, 0.35);
+    border: 1px solid var(--color-slate);
 
     transition: transform 0.35s ease,
                 border-color 0.35s ease;
@@ -72,7 +72,7 @@
 
 .profile-avatar:hover {
     transform: translateY(-5px);
-    border-color: #A855F7;
+    border-color: var(--color-charcoal);
 }
 
 /* Tablet */

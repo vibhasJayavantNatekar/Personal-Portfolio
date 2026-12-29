@@ -1,7 +1,7 @@
 .contact-wrapper {
     width: 100%;
     padding: 6rem 9%;
-    background: #15151C;
+   background: var(--color-gray);
 }
 
 .contact-header {
@@ -18,7 +18,7 @@
 }
 
 .contact-subtitle {
-    color: #9999A3;
+    color: var(--color-charcoal);
     font-size: 1rem;
     line-height: 1.8;
 }
@@ -39,14 +39,14 @@
 }
 
 .contact-info > h3 {
-    color: #F5F5F5;
+    color: var(--color-charcoal);
     font-size: 1.4rem;
     font-weight: 600;
     margin-bottom: 1rem;
 }
 
 .contact-description {
-    color: #A1A1AA;
+   color: var(--color-charcoal);
     font-size: 1rem;
     line-height: 1.8;
     margin-bottom: 2rem;
@@ -71,10 +71,10 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid rgba(168, 85, 247, 0.35);
     border-radius: 8px;
-    background: rgba(168, 85, 247, 0.1);
-    color: #C084FC;
+    border: 1px solid var(--border-color);
+background: var(--color-ivory);
+color: var(--color-slate);
     font-size: 1.3rem;
 }
 
@@ -86,12 +86,12 @@
 }
 
 .contact-label {
-    color: #9999A3;
+    color: var(--color-charcoal);
     font-size: 0.85rem;
 }
 
 .contact-item a {
-    color: #E5E5E5;
+    color: var(--color-charcoal);
     font-size: 1rem;
     font-weight: 500;
     text-decoration: none;
@@ -100,25 +100,27 @@
 }
 
 .contact-item a:hover {
-    color: #C084FC;
+    color: var(--color-slate);
 }
 
 .contact-form-card {
     width: 100%;
     padding: 2rem;
-    border: 1px solid #30303A;
     border-radius: 10px;
-    background: #1B1B24;
+    border: 1px solid var(--border-color);
+background: var(--color-ivory);
 }
 
 .form-heading {
-    color: #F5F5F5;
+     color: var(--color-charcoal);
     font-size: clamp(1.1rem, 2vw, 1.3rem);
     font-weight: 600;
     white-space: nowrap;
     padding-bottom: 1.2rem;
     margin-bottom: 1.5rem;
-    border-bottom: 1px solid #30303A;
+border-bottom: 1px solid var(--border-color);
+
+  
 }
 
 .contact-form-card form {
@@ -132,11 +134,11 @@
 .contact-form-card form textarea {
     width: 100%;
     padding: 1rem 1.1rem;
-    border: 1px solid #383842;
+     border: 1px solid var(--border-color);
     border-radius: 6px;
     outline: none;
-    background: #15151C;
-    color: #F5F5F5;
+    background: #FFFFFF;
+    color: var(--color-charcoal);
     font-family: inherit;
     font-size: 1rem;
     transition: border-color 0.3s ease, box-shadow 0.3s ease;
@@ -153,31 +155,34 @@
 
 .contact-form-card form input::placeholder,
 .contact-form-card form textarea::placeholder {
-    color: #777782;
+  color: #777777;
 }
 
 .contact-form-card form input:focus,
 .contact-form-card form textarea:focus {
-    border-color: #A855F7;
-    box-shadow: 0 0 10px rgba(168, 85, 247, 0.15);
+    border-color: var(--color-slate);
+box-shadow: 0 0 8px rgba(109, 129, 150, 0.2);
 }
 
 .send-btn {
     width: 100%;
     padding: 0.95rem;
-    border: 1px solid #A855F7;
+   border: 1px solid var(--color-slate);
     border-radius: 6px;
-    background: #A855F7;
-    color: #fff;
+    background: var(--color-slate);
+    color: var(--color-ivory);
     font-size: 1rem;
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s ease;
+
+    
 }
 
 .send-btn:hover:not(:disabled) {
-    background: transparent;
-    color: #C084FC;
+  background: var(--color-charcoal);
+border-color: var(--color-charcoal);
+color: var(--color-ivory);
     transform: translateY(-3px);
 }
 

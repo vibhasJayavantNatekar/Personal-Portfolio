@@ -1,3 +1,46 @@
+:root {
+    --color-charcoal: #4A4A4A;
+    --color-gray: #CBCBCB;
+    --color-ivory: #FFFFE3;
+    --color-slate: #6D8196;
+
+    --bg-primary: var(--color-ivory);
+    --bg-secondary: var(--color-gray);
+    --bg-dark: var(--color-charcoal);
+
+    --text-primary: var(--color-charcoal);
+    --text-secondary: #626262;
+
+    --accent-primary: var(--color-slate);
+    --border-color: #B5B5AD;
+}
+
+/* :root {
+    --color-charcoal: #7A463D;
+    --color-gray: #A59837;
+    --color-ivory: #FAF9F0;
+    --color-slate: #2C00FA;
+
+    --color-red: #FA2400;
+    --color-yellow: #FADD00;
+    --color-green: #00FA8C;
+
+    --bg-primary: var(--color-ivory);
+    --bg-secondary: var(--color-charcoal);
+    --bg-dark: var(--color-charcoal);
+    --bg-card: #FFFFFF;
+
+    --text-primary: #3A302D;
+    --text-secondary: #6B625E;
+    --text-light: var(--color-ivory);
+
+    --accent-primary: var(--color-slate);
+    --accent-hover: #2100C7;
+    --accent-highlight: var(--color-red);
+
+    --border-color: #D8D0C5;
+} */
+
 *{
     padding: 0;
     margin: 0;
@@ -5,6 +48,12 @@
 }
 html{
     scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: inherit;
 }
 a{
     text-decoration: none;

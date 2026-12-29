@@ -1,7 +1,7 @@
 .resume-wrapper {
     width: 100%;
     padding: 6rem 9%;
-    background: #101014;
+    background: var(--color-ivory);
     text-align: center;
 }
 
@@ -12,7 +12,7 @@
 
 .resume-label {
     display: inline-block;
-    color: #B983FF;
+    color: var(--color-slate);
     font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 3px;
@@ -27,7 +27,7 @@
 }
 
 .resume-subtitle {
-    color: #9999A3;
+    color: var(--color-charcoal);
     font-size: 1rem;
     line-height: 1.8;
 }
@@ -43,8 +43,8 @@
     width: 75%;
     max-width: 850px;
     padding: 0.6rem;
-    background: #1B1B24;
-    border: 1px solid #30303A;
+    background: var(--color-gray);
+border: 1px solid var(--border-color);
     border-radius: 10px;
     overflow: hidden;
     transition: transform 0.35s ease, border-color 0.35s ease;
@@ -52,7 +52,7 @@
 
 .resume-preview:hover {
     transform: translateY(-5px);
-    border-color: rgba(168, 85, 247, 0.6);
+    border-color: var(--color-slate);
 }
 
 .resume-img {
@@ -69,24 +69,30 @@
     justify-content: center;
     gap: 0.7rem;
     padding: 0.9rem 1.8rem;
-    border: 1px solid #A855F7;
+    border: 1px solid var(--color-slate);
     border-radius: 6px;
-    background: #A855F7;
-    color: #fff;
+    background: var(--color-slate);
+    color: var(--color-ivory);
     font-size: 0.95rem;
     font-weight: 600;
     text-decoration: none;
     transition: all 0.3s ease;
+
+    
+
+
+
 }
 
 .download-btn:hover {
-    background: transparent;
-    color: #C084FC;
+    background: var(--color-charcoal);
+border-color: var(--color-charcoal);
+color: var(--color-ivory);
     transform: translateY(-3px);
 }
 
 .download-btn:focus-visible {
-    outline: 2px solid #C084FC;
+    outline: 2px solid var(--color-slate);
     outline-offset: 4px;
 }
 
